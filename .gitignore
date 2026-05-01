@@ -1,0 +1,61 @@
+# ===========================
+# Python Deep Learning .gitignore
+# ===========================
+
+# ---------- Python cache ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyc
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ---------- Dataset contents (keep structure via .gitkeep) ----------
+data/train/*
+!data/train/.gitkeep
+data/val/*
+!data/val/.gitkeep
+data/test/*
+!data/test/.gitkeep
+
+# ---------- Model weights (keep structure via .gitkeep) ----------
+weights/*
+!weights/.gitkeep
+
+# ---------- Training artifacts ----------
+*.png
+*.jpg
+*.jpeg
+runs/
+logs/
+wandb/
+mlruns/
+
+# ---------- Jupyter Notebooks ----------
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Distribution / Packaging ----------
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ---------- Misc ----------
+*.log
